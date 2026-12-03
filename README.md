@@ -1,5 +1,6 @@
-## Hi there 👋
 
+# Hi there 👋
+#[368配置单英文版.docx](https://github.com/user-attachments/files/35780848/368.docx)
 <!--
 **edgebander-machine/edgebander-machine** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
